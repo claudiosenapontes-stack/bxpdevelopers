@@ -66,6 +66,21 @@
       "source": "/r&dpt",
       "destination": "/r&dPT",
       "permanent": false
+    },
+    {
+      "source": "/6400EN",
+      "destination": "/6400",
+      "permanent": false
+    },
+    {
+      "source": "/6400en",
+      "destination": "/6400",
+      "permanent": false
+    },
+    {
+      "source": "/6400pt",
+      "destination": "/6400PT",
+      "permanent": false
     }
   ]
 }
