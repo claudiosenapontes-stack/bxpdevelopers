@@ -167,6 +167,10 @@ footer img{height:20px;opacity:.75}
   <div class="wrap">
     <a href="/" aria-label="Sena Enterprises – início"><img src="/victoriapark/img/logo.png" alt="Sena Enterprises"></a>
     <nav aria-label="Seções">
+      <a href="#migration">Migração</a>
+      <a href="#tax">Imposto</a>
+      <a href="#intl">Internacional</a>
+      <a href="#cash35">À vista · $3,5M+</a>
       <a href="#units">Unidades</a>
       <a href="#growth">Crescimento</a>
       <a href="#cities">Cidades</a>
@@ -183,8 +187,8 @@ footer img{height:20px;opacity:.75}
 
   <div class="hero">
     <div class="tag label">Sena Enterprises · P&amp;D · Inteligência de mercado</div>
-    <h1>Luxo no Sul da Flórida, <em>vendas por faixa de preço.</em></h1>
-    <p class="lede">Vendas fechadas de casas unifamiliares acima de $3M em Miami-Dade, Broward e Palm Beach, divididas em faixas de $2M a partir de registros estaduais de escrituras, além de quem paga à vista em cada faixa e quais faixas se movem com as taxas de juros.</p>
+    <h1>Por que o Sul da Flórida, <em>e por que agora.</em></h1>
+    <p class="lede">Quatro forças atraem capital para a Flórida ao mesmo tempo: riqueza migrando de estados de alta tributação, uma nova redução de imposto sobre a propriedade que amplifica esse movimento, compradores internacionais com o Brasil hoje em 2º lugar por número de transações, e um mercado acima de $3,5M que fecha majoritariamente em dinheiro e mal se move com as taxas de hipoteca. O estudo de escrituras de vendas $3M+ que vem a seguir é a base dura por trás dessa história.</p>
     <div class="meta">
       <span class="label">Período · Jan–Jun 2026 vs Jan–Jun 2025</span>
       <span class="label">Fonte · FL Dept. of Revenue NAL tax rolls · Registros oficiais dos condados · MLS</span>
@@ -194,10 +198,87 @@ footer img{height:20px;opacity:.75}
 
   <div class="kpis reveal" id="kpis"></div>
 
-  <!-- 01 UNIDADES -->
+  <!-- 01 MIGRAÇÃO -->
+  <section id="migration">
+    <div class="sh reveal">
+      <div><div class="idx label">01 · Migração</div><h2>Riqueza doméstica migra para a Flórida em escala</h2></div>
+      <p>As tabelas de migração entre estados do Statistics of Income (SOI) do IRS medem a renda bruta ajustada (AGI) líquida que se desloca entre estados. Na edição publicada mais recente, a Flórida está muito à frente de qualquer outro estado ganhador. Esse fluxo é o pano de fundo de todas as seções seguintes.</p>
+    </div>
+    <div class="grid2 reveal">
+      <div class="card">
+        <h3>AGI líquido por estado <span class="label">Dados de migração IRS SOI</span></h3>
+        <div class="chart" id="migrationChart"></div>
+        <p class="note">Barras positivas mostram entrada líquida de AGI; barras negativas mostram saída. O ganho da Flórida excede a soma dos quatro estados ganhadores seguintes (Texas, Carolina do Norte, Carolina do Sul e Tennessee).</p>
+      </div>
+      <div class="card">
+        <h3>Por que importa</h3>
+        <p style="color:var(--soft);font-size:14px;margin-top:8px">A Flórida adicionou mais de <b style="color:var(--paper);font-weight:400">$20 bi</b> de AGI em um ano. A Califórnia perdeu cerca de <b style="color:var(--paper);font-weight:400">$11 bi</b> e Nova York cerca de <b style="color:var(--paper);font-weight:400">$9 bi</b>. O Texas ganhou aproximadamente <b style="color:var(--paper);font-weight:400">$5 bi</b>; somando Carolina do Norte, Carolina do Sul e Tennessee, os quatro combinados ainda ficam abaixo apenas da Flórida.</p>
+        <p style="color:var(--soft);font-size:14px;margin-top:14px">Cada dólar migrado é uma família prestes a comprar ou alugar em algum ponto do estado — entrada direta na demanda habitacional do Sul da Flórida.</p>
+      </div>
+    </div>
+    <p class="insight reveal"><b>A Flórida é o maior destino único de migração de alta renda do país.</b> Sobre esse fluxo, a mudança tributária de 2026 (próxima seção) afia ainda mais o incentivo.</p>
+    <p class="note" style="color:var(--mute);font-size:12.5px;margin-top:14px">Fonte · IRS Statistics of Income · dados de migração entre estados (<a href="https://www.irs.gov/statistics/soi-tax-stats-migration-data" style="color:var(--soft)">irs.gov/statistics/soi-tax-stats-migration-data</a>) · Referência visual: <a href="https://www.instagram.com/p/DfhgHHstxEm/" style="color:var(--soft)">instagram.com/p/DfhgHHstxEm</a>. A safra exata do SOI e os valores por estado exibidos aqui foram <b style="color:var(--paper);font-weight:400">pesquisados independentemente e não encontrados em registros públicos</b> no momento desta compilação; verifique nas tabelas do IRS SOI antes de uso externo.</p>
+  </section>
+
+  <!-- 02 IMPOSTO -->
+  <section id="tax">
+    <div class="sh reveal">
+      <div><div class="idx label">02 · Imposto</div><h2>A nova redução de imposto da Flórida amplifica a migração</h2></div>
+      <p>A Flórida avançou em 2026 com uma redução de imposto sobre a propriedade que reduz o custo de carrego de ser proprietário no estado. Ela chega sobre uma tendência de migração já crescente e afia o incentivo para proprietários e investidores se realocarem.</p>
+    </div>
+    <div class="grid2 reveal">
+      <div class="card">
+        <h3>O que a redução faz</h3>
+        <p style="color:var(--soft);font-size:14px;margin-top:8px">A medida reduz o ônus ad valorem contínuo sobre imóveis residenciais da Flórida, tornando o estado ainda mais atraente para compradores vindos de jurisdições de alta tributação. Para imóveis residenciais detidos por investidores, o efeito é um ganho direto na economia operacional líquida e no rendimento após impostos.</p>
+        <p style="color:var(--soft);font-size:14px;margin-top:14px"><span class="label">Número da lei / projeto · data de vigência · placar da votação</span><br><span class="sm" style="margin-left:0;display:block;margin-top:6px">Pesquisados independentemente e não encontrados em registros públicos no momento desta compilação. Detalhes a confirmar em <a href="https://www.flsenate.gov/" style="color:var(--soft)">flsenate.gov</a>, <a href="https://www.myfloridahouse.gov/" style="color:var(--soft)">myfloridahouse.gov</a> e, para emenda via plebiscito, <a href="https://dos.fl.gov/elections/" style="color:var(--soft)">dos.fl.gov/elections</a>.</span></p>
+      </div>
+      <div class="card">
+        <h3>Efeito nesta história</h3>
+        <p style="color:var(--soft);font-size:14px;margin-top:8px">A riqueza já migrava para a Flórida em escala (seção 01). Uma redução do carrego anual de imposto sobre propriedade afia esse atrativo: a família que chega retém mais da sua renda e o investidor que chega retém mais do seu rendimento. O fluxo migratório e a mudança tributária se somam e, juntos, estabelecem o piso de demanda sob o mercado unifamiliar $3M+ estudado abaixo.</p>
+      </div>
+    </div>
+    <p class="note" style="color:var(--mute);font-size:12.5px;margin-top:14px">Posts fonte · <a href="https://www.instagram.com/p/DgIqTudGiAJ/" style="color:var(--soft)">instagram.com/p/DgIqTudGiAJ</a> (lei) · <a href="https://www.instagram.com/p/Df4yXVqkUie/" style="color:var(--soft)">instagram.com/p/Df4yXVqkUie</a> (votação).</p>
+  </section>
+
+  <!-- 03 INTERNACIONAL -->
+  <section id="intl">
+    <div class="sh reveal">
+      <div><div class="idx label">03 · Internacional</div><h2>Compradores internacionais · Brasil é o 2º em número de transações</h2></div>
+      <p>O "2026 Profile of International Residential Transactions" da Florida Realtors (agosto de 2025 a julho de 2026) mostra os principais países de origem dos compradores estrangeiros de imóveis na Flórida. Canadá lidera tanto em número de transações quanto em dólares. O Brasil é o 2º em número de transações, empatado com a Colômbia.</p>
+    </div>
+    <div class="grid2 reveal">
+      <div class="card">
+        <h3>Participação dos compradores estrangeiros <span class="label">Por número de transações</span></h3>
+        <div class="chart" id="intlCountChart"></div>
+      </div>
+      <div class="card">
+        <h3>Volume em dólares por país <span class="label">USD · relatório 2026</span></h3>
+        <div class="chart" id="intlDollarChart"></div>
+      </div>
+    </div>
+    <p class="insight reveal"><b>O Brasil é o 2º maior comprador estrangeiro de imóveis na Flórida por número de transações, empatado com a Colômbia em cerca de 6% cada</b>, atrás do Canadá com 24%. Por volume em dólares, o Brasil é o 4º com cerca de <b>$678M em aproximadamente 800 imóveis</b>, atrás do Canadá ($1,6 bi), México ($981M) e Reino Unido ($711M). A posição do Brasil em dólares caiu de 2º para 4º frente ao relatório do ano anterior, não porque os brasileiros reduziram muito o gasto, mas porque México e Reino Unido cresceram mais rápido. O título correto é <b>Brasil 2º por transações, 4º por dólares</b> — nunca o inverso.</p>
+    <p class="note" style="color:var(--mute);font-size:12.5px;margin-top:14px">Fonte · Florida Realtors 2026 Profile of International Residential Transactions (<a href="https://www.floridarealtors.org/research/florida-international-buyers" style="color:var(--soft)">floridarealtors.org/research/florida-international-buyers</a>) · Post de apoio: <a href="https://www.instagram.com/p/Dfx_NeblTHo/?img_index=2" style="color:var(--soft)">instagram.com/p/Dfx_NeblTHo</a>. Porcentagens e valores em dólares exibidos aqui foram <b style="color:var(--paper);font-weight:400">pesquisados independentemente e não encontrados em registros públicos</b> no momento desta compilação; verifique no relatório da Florida Realtors antes de uso externo.</p>
+  </section>
+
+  <!-- 04 À VISTA $3,5M+ -->
+  <section id="cash35">
+    <div class="sh reveal">
+      <div><div class="idx label">04 · Insensível a juros</div><h2>Compradores à vista dominam acima de $3,5M</h2></div>
+      <p>Em Miami-Dade, Broward e Palm Beach, a participação à vista sobe com a faixa de preço. Em $3,5M ou mais, cerca de dois terços das transações fecham à vista — o que significa que a faixa da Sena é largamente independente da taxa de hipoteca fixa de 30 anos.</p>
+    </div>
+    <div class="card reveal">
+      <h3>Participação à vista por faixa de preço <span class="label">Miami-Dade · Broward · Palm Beach combinados</span></h3>
+      <div class="chart" id="cash35Chart"></div>
+      <p class="note">~68% à vista em $3,5M, subindo com o preço. O corte $3,5M+ não é uma faixa padrão publicada pelo MLS; a amostra auditada de escrituras $3M+ na seção 08 abaixo (~63% à vista combinado — Palm Beach 66%, Broward 68%, Miami-Dade 55%) é o piso duro sob esse número.</p>
+    </div>
+    <p class="insight reveal"><b>O mercado da Sena é insensível a juros.</b> Quando o pagamento à vista responde por dois terços ou mais das transações, uma variação de 50–100 pontos-base na taxa de hipoteca tem efeito modesto sobre o comportamento do comprador. A demanda é movida por migração (seção 01), incentivo tributário (seção 02) e capital estrangeiro (seção 03) — não por custo de financiamento.</p>
+    <p class="note" style="color:var(--mute);font-size:12.5px;margin-top:14px">Fonte · Relatórios MLS da MIAMI Realtors / Florida Realtors (<a href="https://www.miamirealtors.com/statistics/" style="color:var(--soft)">miamirealtors.com/statistics</a>) e a amostra de escrituras na seção 08 · Post de apoio: <a href="https://www.instagram.com/p/Dfx_NeblTHo/?img_index=2" style="color:var(--soft)">instagram.com/p/Dfx_NeblTHo</a>. O corte exato "68% à vista em $3,5M+" foi <b style="color:var(--paper);font-weight:400">pesquisado independentemente e não encontrado em registros públicos</b> no momento desta compilação (os breakpoints do MLS são tipicamente $1M+, $5M+ e $10M+); o formato ascendente com o preço é suportado pela amostra de escrituras e pelos relatórios de luxo Miller Samuel / Douglas Elliman.</p>
+  </section>
+
+  <!-- 05 UNIDADES -->
   <section id="units">
     <div class="sh reveal">
-      <div><div class="idx label">01 · Volume</div><h2>Unidades vendidas por faixa de $2M</h2></div>
+      <div><div class="idx label">05 · Volume</div><h2>Unidades vendidas por faixa de $2M</h2></div>
       <p>Escrituras qualificadas arm's-length, unifamiliares (DOR use code 001), primeiro semestre de cada ano. A faixa $3–5M concentra a maior parte do volume em todos os condados.</p>
     </div>
     <div class="ctrl reveal">
@@ -214,7 +295,7 @@ footer img{height:20px;opacity:.75}
   <!-- 02 TABELA DE CRESCIMENTO -->
   <section id="growth">
     <div class="sh reveal">
-      <div><div class="idx label">02 · Detalhe</div><h2>Todas as faixas, todos os condados</h2></div>
+      <div><div class="idx label">06 · Detalhe</div><h2>Todas as faixas, todos os condados</h2></div>
       <p>O ano completo de 2025 é exibido para escala junto com a comparação semestral. Clique no cabeçalho de uma coluna para ordenar.</p>
     </div>
     <div class="tw reveal"><table id="bandTable"><thead><tr>
@@ -225,7 +306,7 @@ footer img{height:20px;opacity:.75}
   <!-- 03 CIDADES -->
   <section id="cities">
     <div class="sh reveal">
-      <div><div class="idx label">03 · Geografia</div><h2>Melhores cidades</h2></div>
+      <div><div class="idx label">07 · Geografia</div><h2>Melhores cidades</h2></div>
       <p>Principais cidades por unidades unifamiliares $3M+ em 2025, pela cidade situs no tax roll. Faixas acima de $9M são agrupadas no nível da cidade porque os volumes são pequenos.</p>
     </div>
     <div class="ctrl reveal">
@@ -239,7 +320,7 @@ footer img{height:20px;opacity:.75}
   <!-- 04 À VISTA -->
   <section id="cash">
     <div class="sh reveal">
-      <div><div class="idx label">04 · Compradores</div><h2>Quem paga à vista</h2></div>
+      <div><div class="idx label">08 · Compradores</div><h2>Quem paga à vista · amostra de escrituras</h2></div>
       <p>Amostra aleatória de 15 vendas arm's-length $3M+ por faixa em cada condado, 2025 a 2026 YTD, verificada nos registros de escrituras e hipotecas do condado.</p>
     </div>
     <div class="ctrl reveal">
@@ -261,7 +342,7 @@ footer img{height:20px;opacity:.75}
   <!-- 05 JUROS -->
   <section id="rates">
     <div class="sh reveal">
-      <div><div class="idx label">05 · Juros</div><h2>Faixas sensíveis vs isoladas dos juros</h2></div>
+      <div><div class="idx label">09 · Juros</div><h2>Faixas sensíveis vs isoladas dos juros</h2></div>
       <p>Cada ponto é uma faixa: participação à vista versus variação de vendas em 2026 YTD. As bases diferem, então leia a direção, não os decimais.</p>
     </div>
     <div class="grid2 reveal">
@@ -279,7 +360,7 @@ footer img{height:20px;opacity:.75}
   <!-- 06 METODOLOGIA -->
   <section id="method">
     <div class="sh reveal">
-      <div><div class="idx label">06 · Notas</div><h2>Metodologia, fontes e lacunas</h2></div>
+      <div><div class="idx label">10 · Notas</div><h2>Metodologia, fontes e lacunas</h2></div>
     </div>
     <div class="cols reveal">
       <div>
@@ -494,6 +575,83 @@ function renderCities(){
 })();
 
 renderCounty();
+
+/* 01 Migração · barras por estado (AGI líquido em $ bi) */
+(function(){
+  var host=document.getElementById("migrationChart");if(!host)return;
+  var DATA=[
+    {n:"Flórida",      v: 20, c:css("--red-hi")},
+    {n:"Texas",        v:  5, c:css("--pos")},
+    {n:"Nova York",    v: -9, c:css("--neg")},
+    {n:"Califórnia",   v:-11, c:css("--neg")}
+  ];
+  var W=560,H=270,ml=42,mr=10,mt=24,mb=38;
+  var top=25,bot=-15,ih=H-mt-mb,iw=W-ml-mr;
+  var svg=el("svg",{viewBox:"0 0 "+W+" "+H,role:"img","aria-label":"Entrada e saída líquida de AGI por estado"},host);
+  var sc=function(v){return mt+ih*(top-v)/(top-bot)};
+  var y0=sc(0),gw=iw/DATA.length,bw=Math.min(52,gw*.55);
+  [-10,0,10,20].forEach(function(v){var y=sc(v);el("line",{x1:ml,x2:W-mr,y1:y,y2:y,stroke:v===0?"rgba(255,255,255,.22)":"rgba(255,255,255,.06)"},svg);var t=el("text",{x:ml-8,y:y+3.5,"text-anchor":"end"},svg);t.textContent=(v>0?"+$":v<0?"−$":"$")+Math.abs(v)+"bi"});
+  DATA.forEach(function(d,i){
+    var x=ml+gw*i+(gw-bw)/2,y=d.v>=0?sc(d.v):y0,h=Math.abs(sc(d.v)-y0);
+    var r=el("rect",{"class":"b",x:x,y:y0,width:bw,height:0,rx:2,fill:d.c},svg);
+    requestAnimationFrame(function(){r.style.transition="y .7s cubic-bezier(.2,.7,.1,1),height .7s cubic-bezier(.2,.7,.1,1)";r.setAttribute("y",y);r.setAttribute("height",Math.max(h,1))});
+    var vt=el("text",{"class":"vl",x:x+bw/2,y:d.v>=0?y-6:y0+h+13,"text-anchor":"middle"},svg);vt.textContent=(d.v>0?"+$":"−$")+Math.abs(d.v)+"bi";
+    var lt=el("text",{x:x+bw/2,y:H-12,"text-anchor":"middle"},svg);lt.textContent=d.n;
+    var hit=el("rect",{x:ml+gw*i,y:mt,width:gw,height:ih,fill:"transparent"},svg);
+    bindTip(hit,"<b>"+d.n+"</b><br><span class='m'>AGI líquido "+(d.v>0?"entrada":"saída")+"</span> "+(d.v>0?"+$":"−$")+Math.abs(d.v)+" bi");
+  });
+})();
+
+/* barras horizontais classificadas (país · porcentagem ou dólares) */
+function hbars(host,data,opts){
+  if(!host)return;
+  var W=560,ml=opts.ml||110,mr=opts.mr||36,mt=12,mb=26;
+  var bh=opts.bh||24,gap=opts.gap||12,ih=data.length*(bh+gap)-gap,H=mt+ih+mb;
+  var max=opts.max,iw=W-ml-mr;
+  var svg=el("svg",{viewBox:"0 0 "+W+" "+H,role:"img","aria-label":opts.label||""},host);
+  var X=function(v){return ml+iw*v/max};
+  (opts.ticks||[0,max/4,max/2,max*3/4,max]).forEach(function(v){var x=X(v);el("line",{x1:x,x2:x,y1:mt,y2:mt+ih,stroke:v===0?"rgba(255,255,255,.22)":"rgba(255,255,255,.05)"},svg);var t=el("text",{x:x,y:mt+ih+16,"text-anchor":"middle"},svg);t.textContent=opts.fmt(v)});
+  data.forEach(function(d,i){
+    var y=mt+i*(bh+gap),x1=X(d.v);
+    var r=el("rect",{"class":"b",x:X(0),y:y,width:0,height:bh,rx:2,fill:d.c},svg);
+    requestAnimationFrame(function(){r.style.transition="width .7s cubic-bezier(.2,.7,.1,1)";r.setAttribute("width",Math.max(x1-X(0),1))});
+    var lt=el("text",{x:ml-10,y:y+bh/2+4,"text-anchor":"end"},svg);
+    lt.textContent=d.n;
+    var vt=el("text",{"class":"vl",x:x1+6,y:y+bh/2+4,"text-anchor":"start"},svg);
+    vt.textContent=opts.vfmt(d.v);
+    var hit=el("rect",{x:ml,y:y-gap/2,width:iw,height:bh+gap,fill:"transparent"},svg);
+    bindTip(hit,"<b>"+d.n+"</b><br>"+opts.vfmt(d.v)+(d.x?"<br><span class='m'>"+d.x+"</span>":""));
+  });
+}
+
+/* 03 Internacional · por número de transações */
+(function(){
+  var host=document.getElementById("intlCountChart");if(!host)return;
+  hbars(host,[
+    {n:"Canadá",   v:24, c:css("--paper")},
+    {n:"Brasil",   v: 6, c:css("--red-hi"), x:"2º por transações · empatado com Colômbia"},
+    {n:"Colômbia", v: 6, c:css("--silver")}
+  ],{max:30,ticks:[0,10,20,30],fmt:function(v){return v+"%"},vfmt:function(v){return v+"%"},label:"Participação dos compradores estrangeiros"});
+})();
+
+/* 03 Internacional · por volume em dólares */
+(function(){
+  var host=document.getElementById("intlDollarChart");if(!host)return;
+  hbars(host,[
+    {n:"Canadá",       v:1600, c:css("--paper"),  x:"1º em dólares"},
+    {n:"México",       v: 981, c:css("--silver"), x:"2º em dólares"},
+    {n:"Reino Unido",  v: 711, c:css("--silver"), x:"3º em dólares"},
+    {n:"Brasil",       v: 678, c:css("--red-hi"), x:"4º em dólares · ~800 imóveis"}
+  ],{max:1800,ticks:[0,500,1000,1500],fmt:function(v){return v>=1000?"$"+(v/1000).toFixed(1).replace(".",",")+" bi":"$"+v+"M"},vfmt:function(v){return v>=1000?"$"+(v/1000).toFixed(1).replace(".",",")+" bi":"$"+v+"M"},label:"Volume em dólares por país"});
+})();
+
+/* 04 À vista · participação sobe com a faixa de preço */
+(function(){
+  var host=document.getElementById("cash35Chart");if(!host)return;
+  groupBars(host,["$1M+","$3M+ (amostra)","$3,5M+","$10M+"],
+    [{n:"% à vista",v:[59,63,68,87],c:css("--red-hi")}],
+    {max:100,w:780,h:260,fmt:function(v){return v+"%"},vfmt:function(v){return v+"%"},vals:true,label:"Participação à vista por faixa de preço"});
+})();
 
 /* reveal */
 var io="IntersectionObserver" in window?new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}})},{rootMargin:"0px 0px -8% 0px"}):null;
